@@ -1,11 +1,11 @@
 import { Link } from 'react-router-dom';
-import { Button } from '@/components/ui/button';
+import { Button } from '@/ui-kit/basic/button';
 import { GraduationCap, LogOut, LogIn, Menu } from 'lucide-react';
 import { useAuth } from '@/hooks/useAuth';
 import { useNavigate } from 'react-router-dom';
 import { toast } from 'sonner';
 import { ThemeToggle } from './ThemeToggle';
-import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
+import { Sheet, SheetContent, SheetTrigger } from '@/ui-kit/basic/sheet';
 import { useState } from 'react';
 
 export default function Navbar() {

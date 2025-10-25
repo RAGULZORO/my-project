@@ -1,13 +1,13 @@
 import { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
-import { Input } from '@/components/ui/input';
-import { Button } from '@/components/ui/button';
+import { Input } from '@/ui-kit/basic/input';
+import { Button } from '@/ui-kit/basic/button';
 import { Search, X, ChevronLeft, ChevronRight, Home } from 'lucide-react';
-import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
-import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
-import Navbar from '@/components/Navbar';
-import NoteCard from '@/components/NoteCard';
-import { supabase } from '@/integrations/supabase/client';
+import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/ui-kit/basic/tabs';
+import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/ui-kit/advanced/select';
+import Navbar from '@/layout/Navbar';
+import NoteCard from '@/modules/notes/components/NoteCard';
+import { supabase } from '@/server/supabase/client';
 import { toast } from 'sonner';
 
 interface Note {

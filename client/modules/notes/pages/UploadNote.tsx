@@ -1,14 +1,14 @@
 import { useState, useEffect } from 'react';
 import { useNavigate, Link } from 'react-router-dom';
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
-import { Input } from '@/components/ui/input';
-import { Button } from '@/components/ui/button';
-import { Label } from '@/components/ui/label';
-import { Textarea } from '@/components/ui/textarea';
+import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/ui-kit/basic/card';
+import { Input } from '@/ui-kit/basic/input';
+import { Button } from '@/ui-kit/basic/button';
+import { Label } from '@/ui-kit/basic/label';
+import { Textarea } from '@/ui-kit/basic/textarea';
 import { Upload as UploadIcon, Home } from 'lucide-react';
-import Navbar from '@/components/Navbar';
-import { useAuth } from '@/hooks/useAuth';
-import { supabase } from '@/integrations/supabase/client';
+import Navbar from '@/layout/Navbar';
+import { useAuth } from '@/shared/hooks/useAuth';
+import { supabase } from '@/server/supabase/client';
 import { toast } from 'sonner';
 import { z } from 'zod';
 

@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
-import { Button } from '@/components/ui/button';
+import { Button } from '@/ui-kit/basic/button';
 import { BookOpen, Search, Upload, Shield } from 'lucide-react';
-import Navbar from '@/components/Navbar';
+import Navbar from '@/layout/Navbar';
 
 export default function Home() {
   return (

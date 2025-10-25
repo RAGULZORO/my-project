@@ -1,16 +1,16 @@
 import { useState, useEffect } from 'react';
 import { useNavigate, Link } from 'react-router-dom';
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
-import { Button } from '@/components/ui/button';
-import { Badge } from '@/components/ui/badge';
-import { Input } from '@/components/ui/input';
+import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/ui-kit/basic/card';
+import { Button } from '@/ui-kit/basic/button';
+import { Badge } from '@/ui-kit/basic/badge';
+import { Input } from '@/ui-kit/basic/input';
 import { Check, X, FileText, ExternalLink, Trash2, Users, BarChart, TrendingUp, Clock, Download, Home } from 'lucide-react';
-import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
-import Navbar from '@/components/Navbar';
-import RoleManagement from '@/components/RoleManagement';
-import NotificationBell from '@/components/NotificationBell';
-import { useAuth } from '@/hooks/useAuth';
-import { supabase } from '@/integrations/supabase/client';
+import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/ui-kit/basic/tabs';
+import Navbar from '@/layout/Navbar';
+import RoleManagement from '@/modules/admin/components/RoleManager';
+import NotificationBell from '@/layout/NotificationBell';
+import { useAuth } from '@/shared/hooks/useAuth';
+import { supabase } from '@/server/supabase/client';
 import { toast } from 'sonner';
 
 interface PendingNote {

@@ -1,11 +1,11 @@
 import React from "react";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
-import Home from "../features/home/pages/Home";
-import BrowseNotes from "../features/notes/pages/BrowseNotes";
-import Login from "../features/auth/pages/Login";
-import UploadNote from "../features/notes/pages/UploadNote";
-import AdminPanel from "../features/admin/pages/AdminPanel";
-import Dashboard from "../features/notes/pages/Dashboard";
+import Home from "../../client/modules/home/pages/Home";
+import BrowseNotes from "../../client/modules/notes/pages/BrowseNotes";
+import Login from "../../client/modules/auth/pages/Login";
+import UploadNote from "../../client/modules/notes/pages/UploadNote";
+import AdminPanel from "../../client/modules/admin/pages/AdminPanel";
+import Dashboard from "../../client/modules/notes/pages/Dashboard";
 import NotFound from "../pages/not-found";
 
 const AppRoutes = () => (

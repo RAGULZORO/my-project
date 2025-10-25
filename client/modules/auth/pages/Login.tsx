@@ -1,10 +1,10 @@
 import { useState, useEffect } from 'react';
 import { useNavigate, Link } from 'react-router-dom';
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
-import { Input } from '@/components/ui/input';
-import { Button } from '@/components/ui/button';
-import { Label } from '@/components/ui/label';
-import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
+import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/ui-kit/basic/card';
+import { Input } from '@/ui-kit/basic/input';
+import { Button } from '@/ui-kit/basic/button';
+import { Label } from '@/ui-kit/basic/label';
+import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/ui-kit/basic/tabs';
 import { BookOpen, Home } from 'lucide-react';
 import { useAuth } from '@/hooks/useAuth';
 import { toast } from 'sonner';

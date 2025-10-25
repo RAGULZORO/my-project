@@ -1,5 +1,5 @@
-import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from '@/components/ui/dialog';
-import { Button } from '@/components/ui/button';
+import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from '@/ui-kit/advanced/dialog';
+import { Button } from '@/ui-kit/basic/button';
 import { Download, ExternalLink } from 'lucide-react';
 
 interface PDFPreviewDialogProps {

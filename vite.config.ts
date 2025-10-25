@@ -11,8 +11,6 @@ export default defineConfig({
   plugins: [react()],
   resolve: {
     alias: [
-      { find: "@/components/", replacement: path.resolve(__dirname, "./client/components/") },
-      { find: "@/components", replacement: path.resolve(__dirname, "./client/components") },
       { find: "@/lib/", replacement: path.resolve(__dirname, "./client/shared/") },
       { find: "@/lib", replacement: path.resolve(__dirname, "./client/shared") },
   { find: "@/modules/", replacement: path.resolve(__dirname, "./client/modules/") },
@@ -23,6 +21,8 @@ export default defineConfig({
   { find: "@/ui-kit", replacement: path.resolve(__dirname, "./client/ui-kit") },
       { find: "@/hooks/", replacement: path.resolve(__dirname, "./client/shared/hooks/") },
       { find: "@/hooks", replacement: path.resolve(__dirname, "./client/shared/hooks") },
+      { find: "@/shared/", replacement: path.resolve(__dirname, "./client/shared/") },
+      { find: "@/shared", replacement: path.resolve(__dirname, "./client/shared") },
       { find: "@/integrations/", replacement: path.resolve(__dirname, "./server/") },
       { find: "@/integrations", replacement: path.resolve(__dirname, "./server") },
       { find: "@/server/", replacement: path.resolve(__dirname, "./server/") },

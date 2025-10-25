@@ -1,7 +1,7 @@
 import React from "react";
-import { Toaster } from "../../client/ui-kit/atoms/toaster";
-import { Toaster as Sonner } from "../../client/ui-kit/atoms/sonner";
-import { TooltipProvider } from "../../client/ui-kit/atoms/tooltip";
+import { Toaster } from "../../client/ui-kit/advanced/toaster";
+import { Toaster as Sonner } from "../../client/ui-kit/advanced/sonner";
+import { TooltipProvider } from "../../client/ui-kit/basic/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 
 const queryClient = new QueryClient();

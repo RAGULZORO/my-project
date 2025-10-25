@@ -1,13 +1,13 @@
 import { useState, useEffect } from 'react';
 import { Bell } from 'lucide-react';
-import { Button } from '@/components/ui/button';
-import { Badge } from '@/components/ui/badge';
+import { Button } from '@/ui-kit/basic/button';
+import { Badge } from '@/ui-kit/basic/badge';
 import {
   Popover,
   PopoverContent,
   PopoverTrigger,
-} from '@/components/ui/popover';
-import { ScrollArea } from '@/components/ui/scroll-area';
+} from '@/ui-kit/advanced/popover';
+import { ScrollArea } from '@/ui-kit/basic/scroll-area';
 import { supabase } from '@/integrations/supabase/client';
 import { toast } from 'sonner';
 
